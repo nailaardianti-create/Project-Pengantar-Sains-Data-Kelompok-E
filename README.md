@@ -10,3 +10,11 @@ ANGGOTA KELOMPOK :
 Struktur Repositori :
 dataset/: berisi data mentah smoke detection iot
 notebook python/ : berisi file program tahap pengolahan data
+Slide Presentasi/ : berisi file powerpoint yang digunakan untuk menyampaikan hasil temuan
+Laporan Akhir/ : berisi file laporan hasil penelitian
+README.md/ : berisi deskripsi singkat proyek, nama anggota, struktur repositori, dan petunjuk menjalankan notebook
+PETUNJUK MENJALANKAN NOTEBOOK :
+1. membuka file notebook pada folder Notebook Python menggunakan google colab
+2. melakukan instalasi package yang dibutuhkan
+3. mengambil dataset secara otomatis menggunakan kaggle hub
+4. menjalankan seluruh sel secara berurutan dari atas ke bawah
