@@ -9,3 +9,4 @@ ANGGOTA KELOMPOK :
 5. Azmi Maulana Putra (K1D025111)
 Struktur Repositori :
 dataset/: berisi data mentah smoke detection iot
+notebook python/ : berisi file program tahap pengolahan data
