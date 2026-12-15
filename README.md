@@ -13,11 +13,11 @@ ANGGOTA KELOMPOK :
 
 Struktur Repositori :
 
-dataset/: berisi data mentah smoke detection iot
-notebook python/ : berisi file program tahap pengolahan data
-Slide Presentasi/ : berisi file powerpoint yang digunakan untuk menyampaikan hasil temuan
-Laporan Akhir/ : berisi file laporan hasil penelitian
-README.md/ : berisi deskripsi singkat proyek, nama anggota, struktur repositori, dan petunjuk menjalankan notebook
+1. dataset/: berisi data mentah smoke detection iot
+2. notebook python/ : berisi file program tahap pengolahan data
+3. Slide Presentasi/ : berisi file powerpoint yang digunakan untuk menyampaikan hasil temuan
+4. Laporan Akhir/ : berisi file laporan hasil penelitian
+5. README.md/ : berisi deskripsi singkat proyek, nama anggota, struktur repositori, dan petunjuk menjalankan notebook
 
 PETUNJUK MENJALANKAN NOTEBOOK :
 
